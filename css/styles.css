@@ -1,0 +1,323 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #FAFAF5;
+  --color-sand: #F0EBE3;
+  --color-beige: #E8E0D4;
+  --color-sage: #A8B5A0;
+  --color-sage-light: #C5D1BD;
+  --color-sage-dark: #6B7F63;
+  --color-bark: #8B7E74;
+  --color-bark-dark: #5C5048;
+  --color-forest: #5C6B5E;
+  --color-warmwhite: #FEFCF9;
+  --color-linen: #F5F0EB;
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+* {
+  scroll-behavior: smooth;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #FAFAF5;
+  color: #5C5048;
+}
+
+section {
+  scroll-margin-top: 100px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  background: linear-gradient(
+    135deg,
+    rgba(197, 209, 189, 0.4),
+    rgba(245, 240, 235, 0.8)
+  );
+}
+
+#navbar {
+  background: rgba(250, 250, 245, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.font-serif {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+/* Page transitions */
+.page-section {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.page-section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Hero background */
+.hero-bg {
+  background: linear-gradient(135deg, #F5F0EB 0%, #E8E0D4 40%, #C5D1BD 100%);
+  position: relative;
+}
+
+.hero-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 70% 30%, rgba(168, 181, 160, 0.2) 0%, transparent 60%),
+    radial-gradient(ellipse at 20% 80%, rgba(200, 190, 175, 0.15) 0%, transparent 50%);
+}
+
+/* Subtle texture overlay */
+.texture-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23A8B5A0' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Navigation */
+.nav-link {
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1.5px;
+  background: #6B7F63;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+.nav-link.active {
+  color: #6B7F63;
+}
+
+/* Buttons */
+.cta-btn,
+.cta-outline {
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cta-btn {
+  background: #6B7F63;
+  color: white;
+  padding: 14px 36px;
+  border-radius: 50px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  transition: all 0.4s ease;
+  border: none;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.cta-btn:hover {
+  background: #5C6B5E;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(107, 127, 99, 0.25);
+}
+
+.cta-btn:active {
+  transform: translateY(0);
+}
+
+.cta-outline {
+  background: transparent;
+  color: #6B7F63;
+  border: 1.5px solid #6B7F63;
+  padding: 13px 35px;
+  border-radius: 50px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  transition: all 0.4s ease;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.cta-outline:hover {
+  background: #6B7F63;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(107, 127, 99, 0.2);
+}
+
+/* Cards */
+.focus-card {
+  background: white;
+  border-radius: 16px;
+  padding: 2.5rem;
+  transition: all 0.4s ease;
+  border: 1px solid rgba(168, 181, 160, 0.15);
+}
+
+.focus-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(139, 126, 116, 0.08);
+  border-color: rgba(168, 181, 160, 0.3);
+}
+
+/* Divider */
+.soft-divider {
+  height: 1px;
+  background: linear-gradient(to right, transparent, #C5D1BD, transparent);
+  max-width: 200px;
+  margin: 0 auto;
+}
+
+/* Mobile menu */
+.mobile-menu {
+  transform: translateX(100%);
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.mobile-menu.open {
+  transform: translateX(0);
+}
+
+/* Process step */
+.process-step {
+  position: relative;
+}
+
+.process-step::before {
+  content: attr(data-step);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 4rem;
+  font-weight: 300;
+  color: rgba(168, 181, 160, 0.3);
+  position: absolute;
+  top: -10px;
+  left: 0;
+}
+
+/* Images */
+.therapist-img {
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.image-fallback {
+  background:
+    linear-gradient(135deg, rgba(197, 209, 189, 0.45), rgba(245, 240, 235, 0.75)),
+    #F5F0EB;
+  min-height: 220px;
+  object-fit: cover;
+}
+
+/* Testimonial quote */
+.quote-mark {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 6rem;
+  line-height: 1;
+  color: rgba(168, 181, 160, 0.3);
+}
+
+/* Footer */
+footer a {
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #A8B5A0;
+}
+
+/* Scroll indicator */
+@keyframes bounce-down {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+.scroll-indicator {
+  animation: bounce-down 2s ease-in-out infinite;
+}
+
+/* Fade-in on scroll */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+/* Sage accent bar */
+.sage-bar {
+  width: 60px;
+  height: 3px;
+  background: #A8B5A0;
+  border-radius: 2px;
+}
+
+/* Responsive cleanup */
+@media (max-width: 768px) {
+  section {
+    padding-top: 4rem !important;
+    padding-bottom: 4rem !important;
+  }
+
+  .focus-card {
+    padding: 2rem;
+  }
+
+  .cta-btn,
+  .cta-outline {
+    width: 100%;
+    text-align: center;
+  }
+
+  .quote-mark {
+    font-size: 4rem;
+    left: 1.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+  }
+
+  .page-section,
+  .cta-btn,
+  .cta-outline,
+  .focus-card,
+  .nav-link,
+  .mobile-menu,
+  .scroll-indicator {
+    animation: none !important;
+    transition: none !important;
+  }
+}

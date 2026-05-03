@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="icon" href="/favicon.ico" />
+  <title>Dogwood Counseling — Boulder, Colorado</title>
+  <meta name="description" content="Compassionate therapy for adults navigating life transitions, grief, anxiety, and later-life support in Boulder, Colorado and via telehealth." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body class="antialiased">
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+    <div class="max-w-6xl mx-auto px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="#home" class="flex items-center gap-2 group" aria-label="Dogwood Counseling home">
+          <div class="w-9 h-9 rounded-full overflow-hidden flex items-center justify-center transition-transform duration-300 group-hover:scale-110">
+            <img 
+                src="./assets/images/michelleBrownLogo.webp" 
+                alt="Dogwood Counseling logo" 
+                class="w-full h-full object-cover"
+            />
+          </div>
+          <div>
+            <span class="font-serif text-xl font-medium text-bark-dark tracking-tight">Dogwood Counseling</span>
+            <span class="block text-[10px] uppercase tracking-[0.2em] text-bark font-sans font-medium -mt-0.5">Therapy</span>
+          </div>
+        </a>
+
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#home" class="nav-link text-sm font-medium text-bark" data-nav>Home</a>
+          <a href="#about" class="nav-link text-sm font-medium text-bark" data-nav>About</a>
+          <a href="#areas" class="nav-link text-sm font-medium text-bark" data-nav>Areas of Focus</a>
+          <a href="#approach" class="nav-link text-sm font-medium text-bark" data-nav>Approach</a>
+          <a href="#start" class="nav-link text-sm font-medium text-bark" data-nav>Getting Started</a>
+          <a href="#contact" class="cta-btn text-sm !py-2.5 !px-6">Schedule a Consultation</a>
+        </div>
+
+        <button id="menuBtn" class="md:hidden p-2 text-bark hover:text-sage-dark transition-colors" type="button" aria-label="Open menu">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+    <div class="h-px bg-gradient-to-r from-transparent via-sage-light to-transparent opacity-50"></div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div id="mobileMenu" class="mobile-menu fixed inset-0 z-[60] bg-cream" aria-hidden="true">
+    <div class="flex flex-col h-full">
+      <div class="flex items-center justify-between px-6 h-20">
+        <a href="#home" class="font-serif text-xl font-medium text-bark-dark mobile-link">Dogwood Counseling</a>
+        <button id="closeMenuBtn" class="p-2 text-bark hover:text-sage-dark transition-colors" type="button" aria-label="Close menu">
+          <i data-lucide="x" class="w-6 h-6"></i>
+        </button>
+      </div>
+
+      <div class="flex flex-col items-center justify-center flex-1 gap-8">
+        <a href="#home" class="font-serif text-3xl text-bark-dark hover:text-sage-dark transition-colors mobile-link">Home</a>
+        <a href="#about" class="font-serif text-3xl text-bark-dark hover:text-sage-dark transition-colors mobile-link">About</a>
+        <a href="#areas" class="font-serif text-3xl text-bark-dark hover:text-sage-dark transition-colors mobile-link">Areas of Focus</a>
+        <a href="#approach" class="font-serif text-3xl text-bark-dark hover:text-sage-dark transition-colors mobile-link">Approach</a>
+        <a href="#start" class="font-serif text-3xl text-bark-dark hover:text-sage-dark transition-colors mobile-link">Getting Started</a>
+        <a href="#contact" class="font-serif text-3xl text-bark-dark hover:text-sage-dark transition-colors mobile-link">Contact</a>
+        <div class="mt-4">
+          <a href="#contact" class="cta-btn mobile-link">Schedule a Consultation</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== HOME / HERO ===== -->
+  <section id="home" class="hero-bg texture-overlay min-h-screen flex items-center relative overflow-hidden">
+    <div class="max-w-6xl mx-auto px-6 lg:px-8 py-32 relative z-10 w-full">
+      <div class="grid lg:grid-cols-5 gap-8 xl:gap-16 items-center">
+        <div class="lg:col-span-3">
+          <div class="sage-bar mb-8"></div>
+          <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl font-light text-bark-dark leading-[1.1] mb-6">
+            You don't have to<br />navigate this<br /><em class="text-sage-dark font-normal">alone.</em>
+          </h1>
+          <p class="text-lg sm:text-xl text-bark leading-relaxed mb-10 max-w-lg font-light">
+            Whether you're feeling overwhelmed, stuck in transition, or carrying something heavy—there's room for you here. Therapy is a place to slow down, breathe, and begin finding your way forward.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a href="#contact" class="cta-btn text-center">Schedule a Free Consultation</a>
+            <a href="#about" class="cta-outline text-center">Learn More About Me</a>
+          </div>
+        </div>
+
+        <div class="hidden lg:flex lg:col-span-2 justify-center items-center">
+          <div class="w-full max-w-[380px] h-[460px] opacity-90 rounded-[24px] overflow-hidden shadow-lg bg-sage/10">
+            <img src="./assets/images/dwTree.webp" alt="Dogwood tree" class="w-full h-full object-cover" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 scroll-indicator" aria-hidden="true">
+      <i data-lucide="chevron-down" class="w-6 h-6 text-sage"></i>
+    </div>
+  </section>
+
+  <!-- ===== HOW I CAN HELP ===== -->
+  <section class="py-24 sm:py-32 bg-white texture-overlay">
+    <div class="max-w-6xl mx-auto px-6 lg:px-8">
+      <div class="text-center mb-16 page-section">
+        <div class="sage-bar mx-auto mb-6"></div>
+        <h2 class="font-serif text-4xl sm:text-5xl font-light text-bark-dark mb-4">How I Can Help</h2>
+        <p class="text-bark text-lg max-w-xl mx-auto font-light leading-relaxed">
+          Life can feel unsteady sometimes. I work with adults who are navigating difficult seasons and looking for a safe place to sort things through.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 page-section">
+        <div class="focus-card text-center">
+          <div class="w-14 h-14 rounded-full bg-sage/10 flex items-center justify-center mx-auto mb-5">
+            <i data-lucide="compass" class="w-6 h-6 text-sage-dark"></i>
+          </div>
+          <h3 class="font-serif text-xl font-medium text-bark-dark mb-3">Life Transitions</h3>
+          <p class="text-sm text-bark leading-relaxed">Career changes, relocation, relationship shifts, or any season where you feel untethered from what you knew.</p>
+        </div>
+
+        <div class="focus-card text-center">
+          <div class="w-14 h-14 rounded-full bg-sage/10 flex items-center justify-center mx-auto mb-5">
+            <i data-lucide="heart" class="w-6 h-6 text-sage-dark"></i>
+          </div>
+          <h3 class="font-serif text-xl font-medium text-bark-dark mb-3">Grief & Loss</h3>
+          <p class="text-sm text-bark leading-relaxed">Loss doesn't follow a timeline. Whether recent or long-carried, grief deserves space to be felt and honored.</p>
+        </div>
+
+        <div class="focus-card text-center">
+          <div class="w-14 h-14 rounded-full bg-sage/10 flex items-center justify-center mx-auto mb-5">
+            <i data-lucide="cloud" class="w-6 h-6 text-sage-dark"></i>
+          </div>
+          <h3 class="font-serif text-xl font-medium text-bark-dark mb-3">Anxiety & Overwhelm</h3>
+          <p class="text-sm text-bark leading-relaxed">When your mind won't stop racing and your body feels on edge, we'll find grounded ways to quiet the noise.</p>
+        </div>
+
+        <div class="focus-card text-center">
+          <div class="w-14 h-14 rounded-full bg-sage/10 flex items-center justify-center mx-auto mb-5">
+            <i data-lucide="sun" class="w-6 h-6 text-sage-dark"></i>
+          </div>
+          <h3 class="font-serif text-xl font-medium text-bark-dark mb-3">Aging & Later Life</h3>
+          <p class="text-sm text-bark leading-relaxed">Navigating identity, purpose, and meaning in later chapters—without the pressure to have it all figured out.</p>
+        </div>
+      </div>
+
+      <div class="text-center mt-14 page-section">
+        <a href="#areas" class="cta-outline">Explore Areas of Focus</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MY APPROACH PREVIEW ===== -->
+  <section class="py-24 sm:py-32 bg-cream">
+    <div class="max-w-6xl mx-auto px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <div class="page-section order-2 lg:order-1">
+          <div class="sage-bar mb-6"></div>
+          <h2 class="font-serif text-4xl sm:text-5xl font-light text-bark-dark mb-6">My Approach</h2>
+          <p class="text-bark text-lg font-light leading-relaxed mb-6">
+            I believe therapy works best when it feels like a real relationship—not a clinical exercise. We'll work together at a pace that feels right for you, with curiosity instead of judgment.
+          </p>
+          <p class="text-bark text-lg font-light leading-relaxed mb-8">
+            My approach is collaborative and personalized. That means I don't follow a script. I listen deeply, ask thoughtful questions, and help you connect the dots in a way that feels meaningful and manageable.
+          </p>
+          <div class="flex flex-wrap gap-3 mb-8">
+            <span class="px-4 py-2 bg-sage/10 text-sage-dark text-sm rounded-full font-medium">Collaborative</span>
+            <span class="px-4 py-2 bg-sage/10 text-sage-dark text-sm rounded-full font-medium">Personalized</span>
+            <span class="px-4 py-2 bg-sage/10 text-sage-dark text-sm rounded-full font-medium">Grounded</span>
+            <span class="px-4 py-2 bg-sage/10 text-sage-dark text-sm rounded-full font-medium">Compassion-Focused</span>
+          </div>
+          <a href="#approach" class="cta-outline">Learn More About How We'll Work</a>
+        </div>
+
+        <div class="order-1 lg:order-2 page-section">
+          <div class="relative">
+            <img src="./assets/images/dwTree1.webp" alt="Dogwood tree leaves" class="image-fallback rounded-2xl w-full shadow-lg" />
+            <div class="absolute -bottom-6 -left-6 w-32 h-32 bg-sage/10 rounded-2xl -z-10"></div>
+            <div class="absolute -top-6 -right-6 w-24 h-24 bg-beige/50 rounded-2xl -z-10"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="py-24 sm:py-32 bg-white">
+    <div class="max-w-6xl mx-auto px-6 lg:px-8">
+      <div class="grid lg:grid-cols-5 gap-16 items-start">
+        <div class="lg:col-span-2 page-section">
+          <div class="relative">
+            <img src="./assets/images/michelleBrownHeadshot.webp" alt="Michelle Brown, LCSW" class="image-fallback therapist-img w-full max-w-[320px] mx-auto lg:mx-0 shadow-md" />
+            <div class="absolute -bottom-4 -right-4 w-28 h-28 bg-sage/10 rounded-2xl -z-10"></div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-3 page-section">
+          <div class="sage-bar mb-6"></div>
+          <h2 class="font-serif text-4xl sm:text-5xl font-light text-bark-dark mb-2">About Michelle</h2>
+          <p class="text-sage-dark font-medium mb-8">Licensed Clinical Social Worker (LCSW)</p>
+
+          <p class="text-bark text-lg font-light leading-relaxed mb-6">
+            I'm Michelle Brown, and I've been sitting alongside people in their hardest moments for over fifteen years. Before I was a therapist, I was a person who needed one—so I understand how vulnerable it can feel to reach out for the first time, or to try again.
+          </p>
+          <p class="text-bark text-lg font-light leading-relaxed mb-6">
+            My practice is rooted in genuine care and deep respect for each person's story. I don't believe in one-size-fits-all therapy. Instead, I get to know you—what matters to you, what's been hard, and what you're hoping for—and we build from there.
+          </p>
+          <p class="text-bark text-lg font-light leading-relaxed mb-6">
+            I specialize in working with adults through life transitions, grief, anxiety, and the emotional complexity of aging. My style is warm but honest. I'll never just nod and reflect—I'll be an active, thoughtful partner in your process.
+          </p>
+          <p class="text-bark text-lg font-light leading-relaxed mb-10">
+            When I'm not in session, you'll find me hiking the trails around Boulder, reading in a coffee shop, or spending time with my family. I believe that staying connected to the things that ground us is part of what makes us better humans—and better healers.
+          </p>
+
+          <div class="grid sm:grid-cols-3 gap-6 pt-6 border-t border-sage/15">
+            <div>
+              <div class="font-serif text-3xl font-light text-sage-dark mb-1">15+</div>
+              <div class="text-sm text-bark">Years of Experience</div>
+            </div>
+            <div>
+              <div class="font-serif text-3xl font-light text-sage-dark mb-1">LCSW</div>
+              <div class="text-sm text-bark">Licensed in Colorado</div>
+            </div>
+            <div>
+              <div class="font-serif text-3xl font-light text-sage-dark mb-1">Boulder</div>
+              <div class="text-sm text-bark">In-Person & Virtual</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AREAS OF FOCUS ===== -->
+  <section id="areas" class="py-24 sm:py-32 bg-linen texture-overlay">
+    <div class="max-w-6xl mx-auto px-6 lg:px-8">
+      <div class="text-center mb-20 page-section">
+        <div class="sage-bar mx-auto mb-6"></div>
+        <h2 class="font-serif text-4xl sm:text-5xl font-light text-bark-dark mb-4">Areas of Focus</h2>
+        <p class="text-bark text-lg max-w-xl mx-auto font-light leading-relaxed">
+          These are the spaces where I can sit with you. You don't need to have the right words—just a willingness to show up.
+        </p>
+      </div>
+
+      <div class="space-y-20">
+        <article class="page-section">
+          <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <div class="flex items-center gap-3 mb-4">
+                <div class="w-10 h-10 rounded-full bg-sage/15 flex items-center justify-center">
+                  <i data-lucide="compass" class="w-5 h-5 text-sage-dark"></i>
+                </div>
+                <h3 class="font-serif text-3xl font-light text-bark-dark">Life Transitions</h3>
+              </div>
+              <p class="text-bark text-lg font-light leading-relaxed mb-5">
+                Change—even wanted change—can feel disorienting. Whether you're stepping into a new career, moving through a relationship shift, or simply feeling like the ground beneath you has shifted, it's normal to feel unsteady.
+              </p>
+              <p class="text-bark text-lg font-light leading-relaxed mb-6">
+                Together, we'll make sense of what you're moving through and find ways to anchor yourself—not by rushing to the next chapter, but by honoring where you are right now.
+              </p>
+              <div class="bg-white rounded-xl p-5 border border-sage/10">
+                <p class="text-sm font-medium text-sage-dark mb-2">This might be for you if:</p>
+                <ul class="text-sm text-bark space-y-2 font-light">
+                  <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-sage mt-0.5 flex-shrink-0"></i>You're going through a major life change and feel lost</li>
+                  <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-sage mt-0.5 flex-shrink-0"></i>You're struggling to adjust to a new role or identity</li>
+                  <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-sage mt-0.5 flex-shrink-0"></i>You want support navigating uncertainty with more clarity</li>
+                </ul>
+              </div>
+            </div>
+            <div class="rounded-2xl overflow-hidden shadow-md">
+              <img src="./assets/images/transitions.webp" alt="Butterfly on a flower" class="image-fallback w-full h-72 object-cover" />
+            </div>
+          </div>
+        </article>
+
+        <article class="page-section">
+          <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div class="order-2 lg:order-1 rounded-2xl overflow-hidden shadow-md">
+              <img src="./assets/images/grief.webp" alt="Crisanthamum flower" class="image-fallback w-full h-72 object-cover" />
+            </div>
+            <div class="order-1 lg:order-2">
+              <div class="flex items-center gap-3 mb-4">
+                <div class="w-10 h-10 rounded-full bg-sage/15 flex items-center justify-center">
+                  <i data-lucide="heart" class="w-5 h-5 text-sage-dark"></i>
+                </div>
+                <h3 class="font-serif text-3xl font-light text-bark-dark">Grief & Loss</h3>
+              </div>
+              <p class="text-bark text-lg font-light leading-relaxed mb-5">
+                Grief doesn't follow a neat path. It can show up as sadness, anger, numbness, or all of them at once. It doesn't come with instructions, and there's no right way to do it.
+              </p>
+              <p class="text-bark text-lg font-light leading-relaxed mb-6">
+                I'll walk alongside you in grief—without rushing you or trying to fix it. Loss deserves a witness, and you deserve space to feel what you feel without someone telling you to move on.
+              </p>
+              <div class="bg-white rounded-xl p-5 border border-sage/10">
+                <p class="text-sm font-medium text-sage-dark mb-2">This might be for you if:</p>
+                <ul class="text-sm text-bark space-y-2 font-light">
+                  <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-sage mt-0.5 flex-shrink-0"></i>You've lost someone and feel stuck in the pain</li>
+                  <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-sage mt-0.5 flex-shrink-0"></i>You're carrying a loss that others don't seem to understand</li>
+                  <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-sage mt-0.5 flex-shrink-0"></i>You want a space to grieve without pressure or timeline</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="page-section">
+          <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <div class="flex items-center gap-3 mb-4">
+                <div class="w-10 h-10 rounded-full bg-sage/15 flex items-center justify-center">
+                  <i data-lucide="cloud" class="w-5 h-5 text-sage-dark"></i>
+                </div>
+                <h3 class="font-serif text-3xl font-light text-bark-dark">Anxiety & Depressive Disorders</h3>
+              </div>
+              <p class="text-bark text-lg font-light leading-relaxed mb-5">
+                When your mind is always spinning—replaying conversations, anticipating the worst, or feeling like you can't catch your breath—it can be exhausting. You might look fine on the outside, but inside, you're running on fumes.
+              </p>
+              <p class="text-bark text-lg font-light leading-relaxed mb-6">
+                In our work together, we'll learn what your anxiety is trying to tell you, develop tools that actually help, and create more room to breathe. Not to eliminate anxiety entirely, but to stop letting it run the show.
+              </p>
+              <div class="bg-white rounded-xl p-5 border border-sage/10">
+                <p class="text-sm font-medium text-sage-dark mb-2">This might be for you if:</p>
+                <ul class="text-sm text-bark space-y-2 font-light">
+                  <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-sage mt-0.5 flex-shrink-0"></i>Your mind races and you can't seem to slow it down</li>
+                  <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-sage mt-0.5 flex-shrink-0"></i>You feel emotionally overloaded but push through anyway</li>
+                  <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-sage mt-0.5 flex-shrink-0"></i>You want practical, grounded ways to find calm</li>
+                </ul>
+              </div>
+            </div>
+            <div class="rounded-2xl overflow-hidden shadow-md">
+              <img src="./assets/images/anxiety.webp" alt="Man pensively sitting at table" class="image-fallback w-full h-72 object-cover" />
+            </div>
+          </div>
+        </article>
+
+        <article class="page-section">
+          <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div class="order-2 lg:order-1 rounded-2xl overflow-hidden shadow-md">
+              <img src="./assets/images/aging.webp" alt="hands embracing" class="image-fallback w-full h-72 object-cover" />
+            </div>
+            <div class="order-1 lg:order-2">
+              <div class="flex items-center gap-3 mb-4">
+                <div class="w-10 h-10 rounded-full bg-sage/15 flex items-center justify-center">
+                  <i data-lucide="sun" class="w-5 h-5 text-sage-dark"></i>
+                </div>
+                <h3 class="font-serif text-3xl font-light text-bark-dark">Aging, Caregiving & Later-Life Support</h3>
+              </div>
+              <p class="text-bark text-lg font-light leading-relaxed mb-5">
+                Getting older brings a unique mix of wisdom, loss, and change. You might be rethinking what matters, navigating shifting relationships, or facing feelings that are hard to name.
+              </p>
+              <p class="text-bark text-lg font-light leading-relaxed mb-6">
+                This is a space to explore what this chapter means to you, find language for what you're experiencing, and move through the emotional complexity of aging—whether that’s navigating family relationships, caregiving, or redefining what purpose looks like now.
+              </p>
+              <div class="bg-white rounded-xl p-5 border border-sage/10">
+                <p class="text-sm font-medium text-sage-dark mb-2">This might be for you if:</p>
+                <ul class="text-sm text-bark space-y-2 font-light">
+                    <li class="flex items-start gap-2">
+                        <i data-lucide="check" class="w-4 h-4 text-sage mt-0.5 flex-shrink-0"></i>
+                        You're navigating identity and meaning in later life
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <i data-lucide="check" class="w-4 h-4 text-sage mt-0.5 flex-shrink-0"></i>
+                        You're facing health concerns or loss of independence
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <i data-lucide="check" class="w-4 h-4 text-sage mt-0.5 flex-shrink-0"></i>
+                        You want support finding purpose and peace
+                    </li>
+
+                    <!-- NEW -->
+                    <li class="flex items-start gap-2">
+                      <i data-lucide="check" class="w-4 h-4 text-sage mt-0.5 flex-shrink-0"></i>
+                       You're navigating difficult or emotional conversations with family
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i data-lucide="check" class="w-4 h-4 text-sage mt-0.5 flex-shrink-0"></i>
+                      You're caring for a partner and are curious about holistic support
+                    </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ETHOS ===== -->
+  <section id="approach" class="py-24 sm:py-32 bg-white">
+    <div class="max-w-6xl mx-auto px-6 lg:px-8">
+      <div class="text-center mb-20 page-section">
+        <div class="sage-bar mx-auto mb-6"></div>
+        <h2 class="font-serif text-4xl sm:text-5xl font-light text-bark-dark mb-4">My Ethos</h2>
+        <p class="text-bark text-lg max-w-xl mx-auto font-light leading-relaxed">
+          Therapy doesn't have to be intimidating. Here's what it actually looks like when we work together.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8 mb-20 page-section">
+        <div class="text-center px-6">
+          <div class="w-16 h-16 rounded-full bg-sage/10 flex items-center justify-center mx-auto mb-6">
+            <i data-lucide="handshake" class="w-7 h-7 text-sage-dark"></i>
+          </div>
+          <h3 class="font-serif text-xl font-medium text-bark-dark mb-3">We Work Together</h3>
+          <p class="text-bark font-light leading-relaxed">This isn't me giving advice from across the room. It's a genuine partnership. We'll set goals together, check in on what's working, and adjust as we go. Your voice matters here.</p>
+        </div>
+
+        <div class="text-center px-6">
+          <div class="w-16 h-16 rounded-full bg-sage/10 flex items-center justify-center mx-auto mb-6">
+            <i data-lucide="user" class="w-7 h-7 text-sage-dark"></i>
+          </div>
+          <h3 class="font-serif text-xl font-medium text-bark-dark mb-3">Tailored to You</h3>
+          <p class="text-bark font-light leading-relaxed">No two people are the same, so no two therapy experiences should be. I draw from several approaches—mindfulness, narrative work, and somatic awareness—based on what resonates with you.</p>
+        </div>
+
+        <div class="text-center px-6">
+          <div class="w-16 h-16 rounded-full bg-sage/10 flex items-center justify-center mx-auto mb-6">
+            <i data-lucide="leaf" class="w-7 h-7 text-sage-dark"></i>
+          </div>
+          <h3 class="font-serif text-xl font-medium text-bark-dark mb-3">Grounded & Real</h3>
+          <p class="text-bark font-light leading-relaxed">I won't use jargon that makes you feel more confused. I'll meet you where you are with warmth, honesty, and respect. We'll go at a pace that feels safe and sustainable for you.</p>
+        </div>
+      </div>
+
+      <div class="page-section">
+        <div class="bg-linen rounded-2xl p-10 sm:p-14 text-center max-w-3xl mx-auto relative">
+          <div class="quote-mark absolute top-4 left-8" aria-hidden="true">&ldquo;</div>
+          <p class="font-serif text-2xl sm:text-3xl text-bark-dark leading-snug font-light italic relative z-10">
+            Therapy isn't about fixing what's broken. It's about creating space for what's true—and finding your way forward from there.
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-20 page-section">
+        <h3 class="font-serif text-2xl font-light text-bark-dark text-center mb-10">Modalities I Draw From</h3>
+        <div class="flex flex-wrap justify-center gap-4 max-w-2xl mx-auto">
+          <span class="px-5 py-3 bg-linen text-bark text-sm rounded-full font-light">Mindfulness-Based Approaches</span>
+          <span class="px-5 py-3 bg-linen text-bark text-sm rounded-full font-light">Narrative Therapy</span>
+          <span class="px-5 py-3 bg-linen text-bark text-sm rounded-full font-light">Somatic Awareness</span>
+          <span class="px-5 py-3 bg-linen text-bark text-sm rounded-full font-light">Strengths-Based Therapy</span>
+          <span class="px-5 py-3 bg-linen text-bark text-sm rounded-full font-light">Grief-Informed Care</span>
+          <span class="px-5 py-3 bg-linen text-bark text-sm rounded-full font-light">Relational Therapy</span>
+
+          <!-- NEW -->
+          <span class="px-5 py-3 bg-linen text-bark text-sm rounded-full font-light">Cognitive Behavioral Therapy (CBT)</span>
+          <span class="px-5 py-3 bg-linen text-bark text-sm rounded-full font-light">Dialectical Behavior Therapy (DBT)</span>
+          <span class="px-5 py-3 bg-linen text-bark text-sm rounded-full font-light">Attachment Theory</span>
+          <span class="px-5 py-3 bg-linen text-bark text-sm rounded-full font-light">Neurobiology-Informed Care</span>
+          <span class="px-5 py-3 bg-linen text-bark text-sm rounded-full font-light">Gottman Method</span>
+          <span class="px-5 py-3 bg-linen text-bark text-sm rounded-full font-light">Emotionally Focused Therapy (EFT)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GETTING STARTED ===== -->
+  <section id="start" class="py-24 sm:py-32 bg-linen texture-overlay">
+    <div class="max-w-6xl mx-auto px-6 lg:px-8">
+      <div class="text-center mb-20 page-section">
+        <div class="sage-bar mx-auto mb-6"></div>
+        <h2 class="font-serif text-4xl sm:text-5xl font-light text-bark-dark mb-4">Getting Started</h2>
+        <p class="text-bark text-lg max-w-xl mx-auto font-light leading-relaxed">
+          Reaching out is often the hardest part. Here's what you can expect so it feels a little less unknown.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8 mb-20 page-section">
+        <div class="bg-white rounded-2xl p-8 border border-sage/10">
+          <div class="flex items-center gap-3 mb-5">
+            <div class="w-10 h-10 rounded-full bg-sage text-white flex items-center justify-center font-serif text-lg">1</div>
+            <h3 class="font-serif text-xl font-medium text-bark-dark">Reach Out</h3>
+          </div>
+          <p class="text-bark font-light leading-relaxed mb-3">You can schedule a free 15-minute phone consultation through the link below, or send me an email. No pressure, no commitment—just a conversation to see if we're a good fit.</p>
+          <p class="text-bark/70 text-sm font-light">This step alone takes courage. I'm glad you're here.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 border border-sage/10">
+          <div class="flex items-center gap-3 mb-5">
+            <div class="w-10 h-10 rounded-full bg-sage text-white flex items-center justify-center font-serif text-lg">2</div>
+            <h3 class="font-serif text-xl font-medium text-bark-dark">First Session</h3>
+          </div>
+          <p class="text-bark font-light leading-relaxed mb-3">In our first session, we'll talk about what brought you here, what you're hoping for, and get a feel for each other. There's no right or wrong way to begin—I'll guide us through.</p>
+          <p class="text-bark/70 text-sm font-light">Think of it as an introduction, not an intake exam.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 border border-sage/10">
+          <div class="flex items-center gap-3 mb-5">
+            <div class="w-10 h-10 rounded-full bg-sage text-white flex items-center justify-center font-serif text-lg">3</div>
+            <h3 class="font-serif text-xl font-medium text-bark-dark">Build Our Work</h3>
+          </div>
+          <p class="text-bark font-light leading-relaxed mb-3">Over time, we'll develop a rhythm that works for you. We'll explore patterns, practice new tools, and check in regularly about how things are going. You set the pace.</p>
+          <p class="text-bark/70 text-sm font-light">I'll be an active partner—not a silent observer.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 border border-sage/10">
+          <div class="flex items-center gap-3 mb-5">
+            <div class="w-10 h-10 rounded-full bg-sage text-white flex items-center justify-center font-serif text-lg">4</div>
+            <h3 class="font-serif text-xl font-medium text-bark-dark">Notice the Shifts</h3>
+          </div>
+          <p class="text-bark font-light leading-relaxed mb-3">Change often happens gradually—in the way you respond to stress, relate to others, or see yourself. We'll celebrate those shifts, even the small ones, together.</p>
+          <p class="text-bark/70 text-sm font-light">Healing isn't linear, but you won't be walking it alone.</p>
+        </div>
+      </div>
+
+      <div class="page-section">
+        <div class="bg-white rounded-2xl p-8 sm:p-12 max-w-3xl mx-auto border border-sage/10">
+          <h3 class="font-serif text-2xl font-light text-bark-dark text-center mb-8">Insurance & Payment</h3>
+          <div class="grid sm:grid-cols-2 gap-8">
+            <div>
+              <h4 class="font-medium text-bark-dark mb-3 flex items-center gap-2">
+                <i data-lucide="shield" class="w-4 h-4 text-sage-dark"></i>
+                Insurance
+              </h4>
+              <ul class="text-bark font-light space-y-2 text-sm">
+                <li>• Aetna</li>
+                <li>• Blue Cross Blue Shield</li>
+                <li>• Cigna</li>
+                <li>• UnitedHealthcare</li>
+                <li>• Out-of-network benefits accepted</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="font-medium text-bark-dark mb-3 flex items-center gap-2">
+                <i data-lucide="credit-card" class="w-4 h-4 text-sage-dark"></i>
+                Private Pay
+              </h4>
+              <ul class="text-bark font-light space-y-2 text-sm">
+                <li>• Individual session (50 min): Contact for rate</li>
+                <li>• Extended session (80 min): Contact for rate</li>
+                <li>• Free 15-minute consultation</li>
+                <li>• Sliding scale available (limited)</li>
+                <li>• Credit card, HSA/FSA accepted</li>
+              </ul>
+            </div>
+          </div>
+          <p class="text-center text-bark/70 text-sm font-light mt-8">Superbills provided for out-of-network reimbursement. I'm happy to help you navigate the process.</p>
+        </div>
+      </div>
+
+      <div class="text-center mt-16 page-section">
+        <a href="#contact" class="cta-btn">Schedule a Free Consultation</a>
+        <p class="text-bark/60 text-sm font-light mt-4">No pressure. No commitment. Just a conversation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="py-24 sm:py-32 bg-white">
+    <div class="max-w-6xl mx-auto px-6 lg:px-8">
+      <div class="text-center mb-16 page-section">
+        <div class="sage-bar mx-auto mb-6"></div>
+        <h2 class="font-serif text-4xl sm:text-5xl font-light text-bark-dark mb-4">Take the First Step</h2>
+        <p class="text-bark text-lg max-w-xl mx-auto font-light leading-relaxed">
+          Whether you're ready to schedule or just have questions, I'm here. Reaching out is brave—and I'll make it as easy as I can.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-5 gap-12 page-section">
+        <div class="lg:col-span-3">
+            <div class="bg-linen rounded-2xl p-8 sm:p-10">
+                <h3 class="font-serif text-2xl font-light text-bark-dark mb-3">Contact Me</h3>
+
+                <p class="text-bark font-light leading-relaxed mb-6">
+                Send a message and I’ll follow up personally to answer questions, talk through availability, and help you decide whether working together feels like a good fit.
+                </p>
+
+                <div id="form-success" class="hidden mb-6 rounded-xl border border-sage/20 bg-sage/10 p-5">
+                  <p class="text-sm text-bark-dark font-light">
+                    Thank you for reaching out. I’ll be in touch within 1–2 business days.
+                  </p>
+                </div>
+                
+                <form 
+                  id="contact-form"
+                  action="https://formspree.io/f/mkoyolel"
+                  method="POST"
+                  class="space-y-5"
+                >
+                  <input type="hidden" name="_subject" value="New Dogwood Counseling inquiry" />
+
+                  <div class="grid sm:grid-cols-2 gap-5">
+                    <div>
+                      <label for="name" class="block text-sm font-medium text-bark-dark mb-2">Name</label>
+                      <input 
+                        type="text" 
+                        id="name" 
+                        name="Name" 
+                        required
+                        class="w-full rounded-xl border border-sage/20 bg-white px-4 py-3 text-bark placeholder:text-bark/40 focus:outline-none focus:ring-2 focus:ring-sage/40 focus:border-sage transition"
+                        placeholder="Your name"
+                      />
+                    </div>
+
+                    <div>
+                      <label for="email" class="block text-sm font-medium text-bark-dark mb-2">Email</label>
+                      <input 
+                        type="email" 
+                        id="email" 
+                        name="Email" 
+                        required
+                        class="w-full rounded-xl border border-sage/20 bg-white px-4 py-3 text-bark placeholder:text-bark/40 focus:outline-none focus:ring-2 focus:ring-sage/40 focus:border-sage transition"
+                        placeholder="you@example.com"
+                      />
+                    </div>
+                  </div>
+
+                  <div class="grid sm:grid-cols-2 gap-5">
+                    <div>
+                      <label for="phone" class="block text-sm font-medium text-bark-dark mb-2">
+                        Phone <span class="text-bark/50 font-light">(optional)</span>
+                      </label>
+                      <input 
+                        type="tel" 
+                        id="phone" 
+                        name="Phone"
+                        class="w-full rounded-xl border border-sage/20 bg-white px-4 py-3 text-bark placeholder:text-bark/40 focus:outline-none focus:ring-2 focus:ring-sage/40 focus:border-sage transition"
+                        placeholder="(555) 555-5555"
+                      />
+                    </div>
+
+                    <div>
+                      <label for="preferred-contact" class="block text-sm font-medium text-bark-dark mb-2">
+                        Preferred contact method
+                      </label>
+                      <select 
+                        id="preferred-contact" 
+                        name="Preferred Contact"
+                        class="w-full rounded-xl border border-sage/20 bg-white px-4 py-3 text-bark focus:outline-none focus:ring-2 focus:ring-sage/40 focus:border-sage transition"
+                      >
+                        <option value="">Select one</option>
+                        <option value="Email">Email</option>
+                        <option value="Phone">Phone</option>
+                        <option value="Either">Either is fine</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="message" class="block text-sm font-medium text-bark-dark mb-2">
+                      What would you like support with?
+                    </label>
+                    <textarea 
+                      id="message" 
+                      name="Message" 
+                      rows="6"
+                      required
+                      class="w-full rounded-xl border border-sage/20 bg-white px-4 py-3 text-bark placeholder:text-bark/40 focus:outline-none focus:ring-2 focus:ring-sage/40 focus:border-sage transition resize-none"
+                      placeholder="Share a little about what you're looking for. Please avoid including urgent or highly sensitive details here."
+                    ></textarea>
+                  </div>
+
+                  <div class="bg-white/70 border border-sage/10 rounded-xl p-4">
+                    <p class="text-xs text-bark/70 font-light leading-relaxed">
+                      Please note: this form is for general inquiries and is not intended for emergencies or crisis support. If you are in crisis, call 988 or go to your nearest emergency room.
+                    </p>
+                  </div>
+
+                  <button type="submit" class="cta-btn w-full sm:w-auto">
+                    Send Message
+                  </button>
+                </form>
+            </div>
+            </div>
+
+        <div class="lg:col-span-2">
+          <div class="mb-8">
+            <h3 class="font-serif text-2xl font-light text-bark-dark mb-6">Contact Directly</h3>
+
+            <div class="space-y-6">
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-full bg-sage/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <i data-lucide="phone" class="w-4 h-4 text-sage-dark"></i>
+                </div>
+                <div>
+                  <p class="font-medium text-bark-dark text-sm">Phone</p>
+                  <a href="tel:+17205137241" class="text-bark font-light hover:text-sage-dark transition-colors">(720) 513-7241</a>
+                  <p class="text-bark/60 text-xs font-light mt-1">I return calls within 48 hours</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-full bg-sage/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <i data-lucide="mail" class="w-4 h-4 text-sage-dark"></i>
+                </div>
+                <div>
+                  <p class="font-medium text-bark-dark text-sm">Email</p>
+                  <a href="mailto:mtompkinsbrown@gmail.com" class="text-bark font-light hover:text-sage-dark transition-colors break-all">mtompkinsbrown@gmail.com</a>
+                  <p class="text-bark/60 text-xs font-light mt-1">Please note: email is not a secure form of communication</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-full bg-sage/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <i data-lucide="map-pin" class="w-4 h-4 text-sage-dark"></i>
+                </div>
+                <div>
+                  <p class="font-medium text-bark-dark text-sm">Office</p>
+                  <p class="text-bark font-light">1790 38th St, Suite 104, Boulder, CO</p>
+                  <p class="text-bark/60 text-xs font-light mt-1">Free parking available</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-full bg-sage/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <i data-lucide="video" class="w-4 h-4 text-sage-dark"></i>
+                </div>
+                <div>
+                  <p class="font-medium text-bark-dark text-sm">Virtual Sessions</p>
+                  <p class="text-bark font-light">Available via secure video</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-linen rounded-xl p-6 mt-6">
+            <h4 class="font-medium text-bark-dark text-sm mb-3 flex items-center gap-2">
+              <i data-lucide="clock" class="w-4 h-4 text-sage-dark"></i>
+              Availability
+            </h4>
+            <div class="text-bark text-sm font-light space-y-3">
+              <p>
+                  I work across a few care networks, with flexibility based on your needs, preferences, and location.
+              </p>
+              <div class="space-y-1">
+                <div class="flex justify-between gap-4">
+                  <span>In-Person (Boulder)</span>
+                  <span>Wed – Fri</span>
+                </div>
+                <div class="flex justify-between gap-4">
+                  <span>Telehealth</span>
+                  <span>Mon – Tue</span>
+                </div>
+              </div>
+              <p class="text-xs text-bark/60 pt-2">
+                Specific availability varies. We'll find a time that works for you.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-16 page-section">
+        <div class="inline-flex items-center gap-3 bg-sage/10 rounded-full px-6 py-3">
+          <i data-lucide="shield-check" class="w-4 h-4 text-sage-dark"></i>
+          <p class="text-bark text-sm font-light">All communications are confidential. Your privacy matters.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-bark-dark text-white/80 py-16">
+    <div class="max-w-6xl mx-auto px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+        <div class="lg:col-span-2">
+          <div class="flex items-center gap-2 mb-4">
+            <div class="w-9 h-9 rounded-full overflow-hidden flex items-center justify-center transition-transform duration-300 group-hover:scale-110">
+              <img 
+                src="./assets/images/michelleBrownLogo.webp" 
+                alt="Dogwood Counseling logo" 
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <span class="font-serif text-xl font-medium text-white">Dogwood Counseling</span>
+          </div>
+          <p class="text-white/60 font-light text-sm leading-relaxed max-w-sm mb-4">
+            Compassionate therapy for adults navigating life transitions, grief, anxiety, and the search for something more. Serving Boulder, CO and all of Colorado via telehealth.
+          </p>
+          <p class="text-white/40 text-xs font-light">LCSW #CSW.099.12345</p>
+        </div>
+
+        <div>
+          <h4 class="text-white font-medium text-sm mb-4 uppercase tracking-wider">Quick Links</h4>
+          <ul class="space-y-2 text-sm font-light">
+            <li><a href="#home" class="text-white/60 hover:text-sage-light transition-colors">Home</a></li>
+            <li><a href="#about" class="text-white/60 hover:text-sage-light transition-colors">About Michelle</a></li>
+            <li><a href="#areas" class="text-white/60 hover:text-sage-light transition-colors">Areas of Focus</a></li>
+            <li><a href="#approach" class="text-white/60 hover:text-sage-light transition-colors">My Ethos</a></li>
+            <li><a href="#start" class="text-white/60 hover:text-sage-light transition-colors">Getting Started</a></li>
+            <li><a href="#contact" class="text-white/60 hover:text-sage-light transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-white font-medium text-sm mb-4 uppercase tracking-wider">Contact</h4>
+          <ul class="space-y-3 text-sm font-light">
+            <li class="flex items-center gap-2 text-white/60"><i data-lucide="phone" class="w-3.5 h-3.5"></i>(720) 513-7241</li>
+            <li class="flex items-center gap-2 text-white/60 break-all"><i data-lucide="mail" class="w-3.5 h-3.5"></i>mtompkinsbrown@gmail.com</li>
+            <li class="flex items-center gap-2 text-white/60"><i data-lucide="map-pin" class="w-3.5 h-3.5"></i>1790 38th St, Suite 104, Boulder, CO</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="soft-divider mb-8 opacity-30"></div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/40 font-light">
+        <p>&copy; 2026 Dogwood Counseling. All rights reserved.</p>
+        <div class="flex gap-6">
+          <a href="#" class="hover:text-white/60 transition-colors">Privacy Policy</a>
+          <a href="#" class="hover:text-white/60 transition-colors">Terms of Service</a>
+          <a href="#" class="hover:text-white/60 transition-colors">Accessibility</a>
+        </div>
+      </div>
+
+      <div class="text-center mt-8">
+        <p class="text-white/30 text-xs font-light leading-relaxed max-w-xl mx-auto">
+          If you are in crisis or having thoughts of suicide, please call 988 or go to your nearest emergency room. This website is not a substitute for emergency services.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
